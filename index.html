@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alpha Insights | 顶级生物医药与宏观投研视界</title>
+    <style>
+        :root {
+            --bg-main: #0b0f19;
+            --bg-card: #151d30;
+            --accent-blue: #38bdf8;
+            --accent-green: #34d399;
+            --accent-orange: #fb923c;
+            --text-main: #f3f4f6;
+            --text-muted: #9ca3af;
+            --border: #22314d;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 0 20px;
+        }
+        header {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo-area h1 {
+            font-size: 24px;
+            font-weight: 800;
+            background: linear-gradient(to right, var(--accent-blue), var(--accent-green));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: 1px;
+        }
+        .logo-area p { font-size: 12px; color: var(--text-muted); margin-top: 4px; }
+        nav a { color: var(--text-main); text-decoration: none; margin-left: 24px; font-size: 14px; }
+        nav a:hover { color: var(--accent-blue); }
+        .main-container { max-width: 1200px; margin: 0 auto 60px auto; }
+        .hero-section {
+            background: radial-gradient(circle at top right, rgba(56, 189, 248, 0.1), transparent);
+            padding: 40px; border-radius: 12px; border: 1px solid var(--border); margin-bottom: 40px;
+        }
+        .hero-section h2 { font-size: 28px; margin-bottom: 12px; }
+        .hero-section p { color: var(--text-muted); max-width: 700px; font-size: 15px; }
+        .grid-title { font-size: 20px; margin-bottom: 24px; display: flex; align-items: center; gap: 8px; }
+        .grid-title::before { content: ''; display: inline-block; width: 4px; height: 18px; background-color: var(--accent-blue); border-radius: 2px; }
+        .reports-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 24px; }
+        .card {
+            background-color: var(--bg-card); border: 1px solid var(--border); border-radius: 12px;
+            padding: 24px; display: flex; flex-direction: column; justify-content: space-between;
+            transition: transform 0.2s, border-color 0.2s; cursor: pointer;
+        }
+        .card:hover { transform: translateY(-4px); border-color: rgba(56, 189, 248, 0.4); }
+        .card-meta { display: flex; gap: 12px; font-size: 12px; color: var(--text-muted); margin-bottom: 12px; }
+        .tag { padding: 2px 8px; border-radius: 4px; font-size: 11px; font-weight: 600; }
+        .tag-biotech { background-color: rgba(56, 189, 248, 0.15); color: var(--accent-blue); }
+        .tag-macro { background-color: rgba(52, 211, 153, 0.15); color: var(--accent-green); }
+        .card h3 { font-size: 18px; margin-bottom: 12px; }
+        .card p { font-size: 14px; color: var(--text-muted); margin-bottom: 20px; flex-grow: 1; }
+        .card-footer { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border); padding-top: 12px; font-size: 13px; }
+        .read-btn { color: var(--accent-blue); font-weight: 600; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-area">
+            <h1>ALPHA INSIGHTS</h1>
+            <p>独立数据法证与基本面透视矩阵</p>
+        </div>
+        <nav>
+            <a href="#">投研主页</a>
+            <a href="#">医药管线监控</a>
+            <a href="#">关于我</a>
+        </nav>
+    </header>
+    <div class="main-container">
+        <section class="hero-section">
+            <h2>欢迎来到我的独立投研空间</h2>
+            <p>穿透跨国药企巨头的财务噪音，清洗外汇折算红利，结合本地研报数据实现脱水，捕捉真正具备超额收益（Alpha）的投资标的。</p>
+        </section>
+        <h2 class="grid-title">最新深度审计研报</h2>
+        <div class="reports-grid">
+            <div class="card">
+                <div>
+                    <div class="card-meta"><span class="tag tag-biotech">BIOTECH</span><span>2026-07-18</span></div>
+                    <h3>强生 (JNJ) 2026 核心财务法证审计报告</h3>
+                    <p>通过 Non-GAAP 调和公式剔除百亿级滑石粉诉讼拨备及无形资产摊销噪音，穿透折算恒定汇率 Operational 真实增速。深度解构 Darzalex 季度突破 40 亿美元大关对 Stelara 专利悬崖的对冲底牌。</p>
+                </div>
+                <div class="card-footer"><span style="color: var(--accent-orange)">机构级深度</span><a href="#" class="read-btn">阅读全文 →</a></div>
+            </div>
+            <div class="card">
+                <div>
+                    <div class="card-meta"><span class="tag tag-biotech">BIOTECH</span><span>2026-06-12</span></div>
+                    <h3>GLP-1 赛道双雄估值见顶还是中场换件？</h3>
+                    <p>对礼来与诺和诺德的产能利用率、口服小分子口服靶点管线转化率进行深度跟踪，解构下一阶段美股医药的核心清算点。</p>
+                </div>
+                <div class="card-footer"><span>未完待续</span><a href="#" class="read-btn">阅读全文 →</a></div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; 2026 Alpha Insights. All investments carry risks.</p>
+    </footer>
+</body>
+</html>
